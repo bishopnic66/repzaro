@@ -1,0 +1,1 @@
+{"expo":{"name":"Repzaro","slug":"repzaro","version":"0.3.0","orientation":"portrait","userInterfaceStyle":"dark","ios":{"bundleIdentifier":"com.repzaro.prototype"},"android":{"package":"com.repzaro.prototype"},"plugins":["expo-image-picker","expo-camera"]}}
