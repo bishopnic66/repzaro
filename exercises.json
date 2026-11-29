@@ -1,0 +1,1027 @@
+[
+  {
+    "name": "Bench press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Incline bench press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Decline bench press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Close grip bench press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Paused bench press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Floor press",
+    "group": "Chest",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Incline dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Decline dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell floor press",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell fly",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Incline dumbbell fly",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Neutral grip dumbbell press",
+    "group": "Chest",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Cable fly",
+    "group": "Chest",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Low to high cable fly",
+    "group": "Chest",
+    "equipment": "Cable"
+  },
+  {
+    "name": "High to low cable fly",
+    "group": "Chest",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Standing cable chest press",
+    "group": "Chest",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Chest press machine",
+    "group": "Chest",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Pec deck",
+    "group": "Chest",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Incline chest press machine",
+    "group": "Chest",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Push up",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Incline push up",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Decline push up",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Wide push up",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Diamond push up",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Chest dip",
+    "group": "Chest",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Bent over row",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Pendlay row",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Underhand barbell row",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "T bar row",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Deadlift",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Rack pull",
+    "group": "Back",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Chest supported dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Renegade row",
+    "group": "Back",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell pullover",
+    "group": "Back",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Single arm dumbbell row",
+    "group": "Back",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Lat pulldown",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Close grip pulldown",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Wide grip pulldown",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Seated cable row",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Single arm cable row",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Straight arm pulldown",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Face pull",
+    "group": "Back",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Assisted pull up",
+    "group": "Back",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Machine row",
+    "group": "Back",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Chest supported machine row",
+    "group": "Back",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Pull up",
+    "group": "Back",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Chin up",
+    "group": "Back",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Inverted row",
+    "group": "Back",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Scapular pull up",
+    "group": "Back",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Superman",
+    "group": "Back",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Overhead press",
+    "group": "Shoulders",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Push press",
+    "group": "Shoulders",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Seated barbell press",
+    "group": "Shoulders",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Landmine press",
+    "group": "Shoulders",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Shoulder press",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Arnold press",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Front raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Reverse fly",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Seated lateral raise",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell shrug",
+    "group": "Shoulders",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Cable lateral raise",
+    "group": "Shoulders",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable front raise",
+    "group": "Shoulders",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable reverse fly",
+    "group": "Shoulders",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable upright row",
+    "group": "Shoulders",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Machine shoulder press",
+    "group": "Shoulders",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Reverse pec deck",
+    "group": "Shoulders",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Machine lateral raise",
+    "group": "Shoulders",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Pike push up",
+    "group": "Shoulders",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Wall handstand hold",
+    "group": "Shoulders",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Scapular push up",
+    "group": "Shoulders",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Barbell curl",
+    "group": "Biceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "EZ bar curl",
+    "group": "Biceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Reverse barbell curl",
+    "group": "Biceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Barbell preacher curl",
+    "group": "Biceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Bicep curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Hammer curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Incline dumbbell curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Concentration curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Cross body hammer curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Zottman curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Spider curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Seated dumbbell curl",
+    "group": "Biceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Cable curl",
+    "group": "Biceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Rope hammer curl",
+    "group": "Biceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Bayesian cable curl",
+    "group": "Biceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "High cable curl",
+    "group": "Biceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Machine preacher curl",
+    "group": "Biceps",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Machine biceps curl",
+    "group": "Biceps",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Skull crusher",
+    "group": "Triceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "JM press",
+    "group": "Triceps",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Triceps extension",
+    "group": "Triceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell kickback",
+    "group": "Triceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Overhead dumbbell extension",
+    "group": "Triceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Lying dumbbell extension",
+    "group": "Triceps",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Rope pushdown",
+    "group": "Triceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Straight bar pushdown",
+    "group": "Triceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Reverse grip pushdown",
+    "group": "Triceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Overhead cable extension",
+    "group": "Triceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Single arm pushdown",
+    "group": "Triceps",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Assisted dip",
+    "group": "Triceps",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Triceps extension machine",
+    "group": "Triceps",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Bench dip",
+    "group": "Triceps",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Triceps push up",
+    "group": "Triceps",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Parallel bar dip",
+    "group": "Triceps",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Squat",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Front squat",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Sumo deadlift",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Good morning",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Barbell hip thrust",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Barbell lunge",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Box squat",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Paused squat",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Zercher squat",
+    "group": "Legs",
+    "equipment": "Barbell"
+  },
+  {
+    "name": "Goblet squat",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell Romanian deadlift",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell lunge",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Reverse lunge",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Bulgarian split squat",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell step up",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell calf raise",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell sumo squat",
+    "group": "Legs",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Leg press",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Hack squat",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Leg extension",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Seated leg curl",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Lying leg curl",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Standing calf raise machine",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Seated calf raise",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Hip abduction machine",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Hip adduction machine",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Glute drive machine",
+    "group": "Legs",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Cable kickback",
+    "group": "Legs",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable pull through",
+    "group": "Legs",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable hip abduction",
+    "group": "Legs",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Bodyweight squat",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Walking lunge",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Glute bridge",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Single leg glute bridge",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Wall sit",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Step up",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Single leg calf raise",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Nordic curl",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Lateral lunge",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Split squat",
+    "group": "Legs",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Plank",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Side plank",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Dead bug",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Bird dog",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Crunch",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Reverse crunch",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Bicycle crunch",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Hollow hold",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Mountain climber",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Flutter kick",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Leg raise",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Hanging knee raise",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Hanging leg raise",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Heel tap",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Bear crawl",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Sit up",
+    "group": "Core",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Cable crunch",
+    "group": "Core",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Pallof press",
+    "group": "Core",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Cable wood chop",
+    "group": "Core",
+    "equipment": "Cable"
+  },
+  {
+    "name": "Russian twist",
+    "group": "Core",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Suitcase carry",
+    "group": "Core",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Weighted crunch",
+    "group": "Core",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Dumbbell side bend",
+    "group": "Core",
+    "equipment": "Dumbbells"
+  },
+  {
+    "name": "Ab crunch machine",
+    "group": "Core",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Captain chair knee raise",
+    "group": "Core",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Walking",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Jogging",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Running",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Jumping jack",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "High knees",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Burpee",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Shadow boxing",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Stair climbing",
+    "group": "Cardio",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Treadmill walk",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Treadmill run",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Stationary bike",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Recumbent bike",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Elliptical",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Rowing machine",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Stair climber",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Air bike",
+    "group": "Cardio",
+    "equipment": "Machine"
+  },
+  {
+    "name": "Cat cow",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Thoracic rotation",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Hip flexor stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Hamstring stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Calf stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Doorway chest stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Child pose",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Ankle rocks",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "World greatest stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "90 90 hip rotation",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Quadriceps stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Figure four stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Wrist stretch",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Shoulder circles",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Neck rotation",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  },
+  {
+    "name": "Adductor rock back",
+    "group": "Mobility",
+    "equipment": "Bodyweight"
+  }
+]
